@@ -1,0 +1,22 @@
+{
+    "dbsolus -> master-firebird - Vieira": {
+        "origem": {
+            "driver": "ODBC DSN (Conexão via DSN 32-bit)",
+            "host": "dbsolus",
+            "porta": "",
+            "banco": "dbsolus_vieira",
+            "usar_autenticacao": true,
+            "usuario": "sa",
+            "senha": "kcms2011"
+        },
+        "destino": {
+            "driver": "ODBC DSN (Conexão via DSN 32-bit)",
+            "host": "master",
+            "porta": "",
+            "banco": "",
+            "usar_autenticacao": false,
+            "usuario": "",
+            "senha": ""
+        }
+    }
+}
